@@ -13,7 +13,12 @@
     "title2": "a okamžik.",
     "lead": "Výběr mé práce ze studia: reportáž, portrét, ateliér i noční experimenty.",
     "button": "Prohlédnout galerii",
-    "photo": null
+    "photo": {
+      "src": "photos/mxd10kd4-ts5ckb.jpg",
+      "thumb": "photos/mxd10kd4-ts5ckb-s.jpg",
+      "w": 1646,
+      "h": 2200
+    }
   },
   "sections": [
     {
@@ -24,10 +29,94 @@
       "title": "Vybrané snímky.",
       "note": "Kliknutím se fotka otevře ve velkém.",
       "items": [
-        { "title": "První fotka", "cat": "Reportáž" },
-        { "title": "Druhá fotka", "cat": "Portrét" },
-        { "title": "Třetí fotka", "cat": "Ateliér" },
-        { "title": "Čtvrtá fotka", "cat": "Noční" }
+        {
+          "title": "První fotka",
+          "cat": "Reportáž",
+          "src": "photos/mxd121tn-3j5fbw.jpg",
+          "thumb": "photos/mxd121tn-3j5fbw-s.jpg",
+          "w": 1017,
+          "h": 1126
+        },
+        {
+          "title": "Druhá fotka",
+          "cat": "Portrét",
+          "src": "photos/mxd10xmo-mrot2z.jpg",
+          "thumb": "photos/mxd10xmo-mrot2z-s.jpg",
+          "w": 1467,
+          "h": 2200
+        },
+        {
+          "title": "Třetí fotka",
+          "cat": "Ateliér",
+          "src": "photos/mxd11vtm-ke8fsx.jpg",
+          "thumb": "photos/mxd11vtm-ke8fsx-s.jpg",
+          "w": 1646,
+          "h": 2200
+        },
+        {
+          "title": "Čtvrtá fotka",
+          "cat": "Noční",
+          "src": "photos/mxd127ap-h9pbhr.jpg",
+          "thumb": "photos/mxd127ap-h9pbhr-s.jpg",
+          "w": 757,
+          "h": 738
+        },
+        {
+          "title": "",
+          "cat": "",
+          "src": "photos/mxd12c9h-10onvi.jpg",
+          "thumb": "photos/mxd12c9h-10onvi-s.jpg",
+          "w": 1390,
+          "h": 2200
+        },
+        {
+          "title": "",
+          "cat": "",
+          "src": "photos/mxd12he1-toydpt.jpg",
+          "thumb": "photos/mxd12he1-toydpt-s.jpg",
+          "w": 907,
+          "h": 1082
+        },
+        {
+          "title": "",
+          "cat": "",
+          "src": "photos/mxd12mg4-4jacww.jpg",
+          "thumb": "photos/mxd12mg4-4jacww-s.jpg",
+          "w": 955,
+          "h": 2200
+        },
+        {
+          "title": "",
+          "cat": "",
+          "src": "photos/mxd12w9o-b52p53.jpg",
+          "thumb": "photos/mxd12w9o-b52p53-s.jpg",
+          "w": 1472,
+          "h": 2200
+        },
+        {
+          "title": "",
+          "cat": "",
+          "src": "photos/mxd131u5-izjhq0.jpg",
+          "thumb": "photos/mxd131u5-izjhq0-s.jpg",
+          "w": 2035,
+          "h": 2200
+        },
+        {
+          "title": "",
+          "cat": "",
+          "src": "photos/mxd135bn-tx2bmk.jpg",
+          "thumb": "photos/mxd135bn-tx2bmk-s.jpg",
+          "w": 824,
+          "h": 822
+        },
+        {
+          "title": "",
+          "cat": "",
+          "src": "photos/mxd139of-5ws6y5.jpg",
+          "thumb": "photos/mxd139of-5ws6y5-s.jpg",
+          "w": 2200,
+          "h": 1685
+        }
       ]
     },
     {
@@ -39,12 +128,49 @@
       "note": "",
       "items": [
         {
-          "title": "Název projektu",
+          "title": "STRUKTURY",
           "date": "Podzim 2026",
           "note": "",
-          "text": "Krátký popis: co bylo zadání, kde a jak fotky vznikly a co se na nich povedlo.",
+          "text": "Hledání struktur v běžném životě",
           "tags": "Reportáž, Denní světlo",
-          "photos": []
+          "photos": [
+            {
+              "src": "photos/mxd159z4-kanhc2.jpg",
+              "thumb": "photos/mxd159z4-kanhc2-s.jpg",
+              "w": 824,
+              "h": 822
+            },
+            {
+              "src": "photos/mxd15eon-xdxbn6.jpg",
+              "thumb": "photos/mxd15eon-xdxbn6-s.jpg",
+              "w": 1390,
+              "h": 2200
+            },
+            {
+              "src": "photos/mxd15im1-ngvkkh.jpg",
+              "thumb": "photos/mxd15im1-ngvkkh-s.jpg",
+              "w": 757,
+              "h": 738
+            },
+            {
+              "src": "photos/mxd15lp3-g6ehhf.jpg",
+              "thumb": "photos/mxd15lp3-g6ehhf-s.jpg",
+              "w": 1017,
+              "h": 1126
+            },
+            {
+              "src": "photos/mxd15o82-ukosfr.jpg",
+              "thumb": "photos/mxd15o82-ukosfr-s.jpg",
+              "w": 1472,
+              "h": 2200
+            },
+            {
+              "src": "photos/mxd15v48-2d3w5f.jpg",
+              "thumb": "photos/mxd15v48-2d3w5f-s.jpg",
+              "w": 1646,
+              "h": 2200
+            }
+          ]
         }
       ]
     },
@@ -57,15 +183,6 @@
       "note": "",
       "body": "Jsem student oboru Fotograf. Baví mě hledat světlo tam, kde ho ostatní přehlédnou.",
       "photo": null
-    },
-    {
-      "id": "kontakt",
-      "type": "contact",
-      "visible": true,
-      "label": "Kontakt",
-      "title": "Pojďme něco vyfotit.",
-      "note": "",
-      "text": "Focení, spolupráce nebo jen dotaz? Napiš mi."
     }
   ]
 }
